@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/auto_newline.png</file>
+        <file>img/copy.png</file>
+        <file>img/cut.png</file>
+        <file>img/find.png</file>
+        <file>img/FONT.png</file>
+        <file>img/list_number.png</file>
+        <file>img/new.png</file>
+        <file>img/open.png</file>
+        <file>img/paste.png</file>
+        <file>img/redo.png</file>
+        <file>img/replace.png</file>
+        <file>img/save.png</file>
+        <file>img/save_as.png</file>
+        <file>img/tools.png</file>
+        <file>img/undo.png</file>
+        <file>img/status_bar.png</file>
+    </qresource>
+</RCC>
