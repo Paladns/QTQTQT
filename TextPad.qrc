@@ -16,5 +16,6 @@
         <file>img/tools.png</file>
         <file>img/undo.png</file>
         <file>img/status_bar.png</file>
+        <file>img/kedaduck.png</file>
     </qresource>
 </RCC>

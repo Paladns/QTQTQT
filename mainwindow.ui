@@ -31,7 +31,7 @@
      <number>2</number>
     </property>
     <item>
-     <widget class="QPlainTextEdit" name="textEdit"/>
+     <widget class="CodeEditor" name="textEdit"/>
     </item>
    </layout>
   </widget>
@@ -53,6 +53,7 @@
     <addaction name="actionSave"/>
     <addaction name="actionSaveAs"/>
     <addaction name="separator"/>
+    <addaction name="actionExit"/>
    </widget>
    <widget class="QMenu" name="menu_2">
     <property name="title">
@@ -274,6 +275,9 @@
    </property>
   </action>
   <action name="actionTools">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="TextPad.qrc">
      <normaloff>:/img/tools.png</normaloff>:/img/tools.png</iconset>
@@ -351,6 +355,9 @@
    </property>
   </action>
   <action name="actionAutoNewLine">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="TextPad.qrc">
      <normaloff>:/img/auto_newline.png</normaloff>:/img/auto_newline.png</iconset>
@@ -366,6 +373,9 @@
    </property>
   </action>
   <action name="actionShowLine">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="TextPad.qrc">
      <normaloff>:/img/list_number.png</normaloff>:/img/list_number.png</iconset>
@@ -429,6 +439,9 @@
    </property>
   </action>
   <action name="actionStatus">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
    <property name="icon">
     <iconset resource="TextPad.qrc">
      <normaloff>:/img/status_bar.png</normaloff>:/img/status_bar.png</iconset>
@@ -454,7 +467,22 @@
     <enum>QAction::MenuRole::NoRole</enum>
    </property>
   </action>
+  <action name="actionExit">
+   <property name="text">
+    <string>退出</string>
+   </property>
+   <property name="toolTip">
+    <string>文件-退出</string>
+   </property>
+  </action>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>CodeEditor</class>
+   <extends>QPlainTextEdit</extends>
+   <header location="global">codeeditor.h</header>
+  </customwidget>
+ </customwidgets>
  <resources>
   <include location="TextPad.qrc"/>
  </resources>
